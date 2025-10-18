@@ -6,6 +6,7 @@ import modelo.*;
 import vista.VistaConsola;
 import java.util.*;
 
+
 public class Principal {
     public static void main(String[] args) {
         VistaConsola vista = new VistaConsola();

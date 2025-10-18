@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+
 public class Competencia {
     private String nombreEvento;
     private List<Equipo> equipos = new ArrayList<>();

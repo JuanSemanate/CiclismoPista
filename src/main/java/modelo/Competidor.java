@@ -1,6 +1,7 @@
 
 package modelo;
 
+
 public abstract class Competidor {
     private String nombre;
     private int edad;

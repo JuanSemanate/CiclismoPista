@@ -14,3 +14,4 @@ public class Velocista extends Competidor {
         return "Velocista -> " + super.toString();
     }
 }
+

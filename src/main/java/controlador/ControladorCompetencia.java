@@ -4,6 +4,7 @@ package controlador;
 import modelo.*;
 import java.util.*;
 
+
 public class ControladorCompetencia {
 
     // Estructura anidada: calculamos tabla desde equipos/competidores

@@ -4,6 +4,7 @@ package vista;
 import modelo.*;
 import java.util.*;
 
+
 public class VistaConsola {
     private final Scanner sc = new Scanner(System.in);
 

@@ -14,3 +14,4 @@ public class Fondista extends Competidor {
         return "Fondista -> " + super.toString();
     }
 }
+
